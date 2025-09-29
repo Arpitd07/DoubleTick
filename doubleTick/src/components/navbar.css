@@ -1,0 +1,12 @@
+.nav-container{
+    display: flex;
+    justify-content: left;
+    height: 30px;
+    width: 100%;
+    border-bottom: 2px solid rgb(230, 230, 230);
+    position: sticky;             /* keep at top */
+  top: 0;                       /* stick to very top */
+  background: #fff;             /* avoid overlap transparency */
+  z-index: 1000;                /* sit above table */
+  padding: 0 16px;
+}
